@@ -1,0 +1,61 @@
+Campaign_ID,Target_Audience,Campaign_Goal,Duration,Channel_Used,Conversion_Rate,Acquisition_Cost,ROI,Location,Language,Clicks,Impressions,Engagement_Score,Customer_Segment,Date,Company
+C001,18-25,Brand Awareness,15 Days,Facebook,12.00%,$420.00,3.2,New York,English,"4,200","85,000",72,Health & Wellness,2024-01-05,AlphaMedia
+C002,26-35,Lead Generation,30 Days,Instagram,18.00%,$680.00,4.1,Los Angeles,English,"6,800","120,000",81,Technology,2024-01-08,BetaBrands
+C003,36-45,Sales,20 Days,Twitter,9.00%,$310.00,2.4,Chicago,English,"2,900","64,000",58,Finance,2024-01-12,GammaGrowth
+C004,18-25,App Installs,10 Days,Pinterest,21.00%,$540.00,5.0,Miami,English,"5,400","95,000",88,Beauty & Fashion,2024-01-15,DeltaDrive
+C005,46-55,Brand Awareness,25 Days,Facebook,7.00%,$290.00,1.9,Houston,English,"1,800","52,000",45,Retirement,2024-01-18,EpsilonEdge
+C006,26-35,Sales,14 Days,Instagram,25.00%,$780.00,6.2,Seattle,English,"9,200","140,000",91,Technology,2024-01-22,AlphaMedia
+C007,18-25,Lead Generation,21 Days,Twitter,14.00%,$360.00,3.5,Boston,English,"3,600","72,000",64,Education,2024-01-25,ZetaZone
+C008,36-45,Brand Awareness,30 Days,Pinterest,8.00%,$250.00,2.1,Denver,English,"2,200","58,000",52,Home & Garden,2024-01-28,BetaBrands
+C009,26-35,App Installs,7 Days,Facebook,31.00%,$920.00,7.4,San Francisco,English,"11,000","160,000",95,Technology,2024-02-01,GammaGrowth
+C010,18-25,Sales,18 Days,Instagram,16.00%,$490.00,4.0,Phoenix,English,"5,200","98,000",77,Health & Wellness,2024-02-04,DeltaDrive
+C011,46-55,Lead Generation,28 Days,Twitter,6.00%,$220.00,1.5,Philadelphia,English,"1,400","42,000",38,Finance,2024-02-07,EpsilonEdge
+C012,36-45,App Installs,12 Days,Pinterest,19.00%,$610.00,4.8,Atlanta,English,"7,100","115,000",83,Beauty & Fashion,2024-02-11,AlphaMedia
+C013,26-35,Brand Awareness,22 Days,Facebook,11.00%,$380.00,2.9,Dallas,English,"3,100","68,000",61,Technology,2024-02-14,ZetaZone
+C014,18-25,Sales,16 Days,Instagram,28.00%,$840.00,6.8,San Diego,English,"10,200","155,000",93,Health & Wellness,2024-02-18,BetaBrands
+C015,36-45,Lead Generation,25 Days,Twitter,10.00%,$340.00,2.6,Portland,English,"2,500","55,000",55,Education,2024-02-21,GammaGrowth
+C016,46-55,Brand Awareness,30 Days,Pinterest,5.00%,$180.00,1.2,Las Vegas,English,"1,100","38,000",32,Retirement,2024-02-25,DeltaDrive
+C017,26-35,App Installs,9 Days,Facebook,27.00%,$760.00,6.0,Austin,English,"8,800","132,000",89,Technology,2024-02-28,EpsilonEdge
+C018,18-25,Sales,14 Days,Instagram,22.00%,$660.00,5.5,Nashville,English,"7,400","118,000",84,Beauty & Fashion,2024-03-03,AlphaMedia
+C019,36-45,Brand Awareness,20 Days,Twitter,8.00%,$270.00,2.0,Jacksonville,English,"1,900","50,000",47,Home & Garden,2024-03-07,ZetaZone
+C020,26-35,Lead Generation,30 Days,Pinterest,17.00%,$520.00,4.3,Columbus,English,"5,900","105,000",78,Finance,2024-03-10,BetaBrands
+C021,18-25,App Installs,11 Days,Facebook,24.00%,$720.00,5.8,Charlotte,English,"8,400","128,000",87,Technology,2024-03-14,GammaGrowth
+C022,46-55,Sales,18 Days,Instagram,7.00%,$240.00,1.7,Indianapolis,English,"1,500","44,000",40,Finance,2024-03-17,DeltaDrive
+C023,26-35,Brand Awareness,26 Days,Twitter,12.00%,$400.00,3.1,San Jose,English,"3,300","70,000",63,Health & Wellness,2024-03-21,EpsilonEdge
+C024,36-45,Lead Generation,15 Days,Pinterest,15.00%,$460.00,3.8,Fort Worth,English,"4,600","88,000",70,Education,2024-03-24,AlphaMedia
+C025,18-25,Sales,22 Days,Facebook,29.00%,$870.00,7.0,Memphis,English,"10,500","158,000",94,Technology,2024-03-28,ZetaZone
+C026,26-35,App Installs,8 Days,Instagram,23.00%,$690.00,5.6,Baltimore,English,"7,800","122,000",85,Beauty & Fashion,2024-04-01,BetaBrands
+C027,46-55,Brand Awareness,30 Days,Twitter,4.00%,$160.00,1.0,Louisville,English,900,"32,000",28,Retirement,2024-04-04,GammaGrowth
+C028,36-45,Sales,17 Days,Pinterest,13.00%,$430.00,3.3,Milwaukee,English,"3,700","76,000",66,Home & Garden,2024-04-08,DeltaDrive
+C029,18-25,Lead Generation,24 Days,Facebook,20.00%,$600.00,4.6,Albuquerque,English,"6,500","110,000",80,Health & Wellness,2024-04-11,EpsilonEdge
+C030,26-35,Brand Awareness,20 Days,Instagram,15.00%,$470.00,3.6,Tucson,English,"4,800","92,000",73,Technology,2024-04-15,AlphaMedia
+C031,46-55,App Installs,13 Days,Twitter,6.00%,$210.00,1.4,Fresno,English,"1,300","40,000",36,Finance,2024-04-18,ZetaZone
+C032,18-25,Sales,19 Days,Pinterest,26.00%,$800.00,6.5,Sacramento,English,"9,500","148,000",92,Beauty & Fashion,2024-04-22,BetaBrands
+C033,36-45,Lead Generation,28 Days,Facebook,11.00%,$370.00,2.7,Mesa,English,"2,700","60,000",57,Education,2024-04-25,GammaGrowth
+C034,26-35,Brand Awareness,22 Days,Instagram,18.00%,$550.00,4.2,Kansas City,English,"6,000","108,000",79,Health & Wellness,2024-04-29,DeltaDrive
+C035,18-25,App Installs,10 Days,Twitter,20.00%,$620.00,5.1,Omaha,English,"7,200","116,000",82,Technology,2024-05-02,EpsilonEdge
+C036,46-55,Sales,25 Days,Pinterest,5.00%,$190.00,1.3,Raleigh,English,"1,200","39,000",33,Retirement,2024-05-06,AlphaMedia
+C037,26-35,Lead Generation,16 Days,Facebook,22.00%,$670.00,5.3,Colorado Springs,English,"7,500","120,000",86,Finance,2024-05-09,ZetaZone
+C038,36-45,Brand Awareness,30 Days,Instagram,9.00%,$300.00,2.2,Long Beach,English,"2,100","56,000",50,Home & Garden,2024-05-13,BetaBrands
+C039,18-25,Sales,14 Days,Twitter,24.00%,$730.00,5.9,Virginia Beach,English,"8,700","134,000",90,Health & Wellness,2024-05-16,GammaGrowth
+C040,26-35,App Installs,9 Days,Pinterest,19.00%,$580.00,4.7,Minneapolis,English,"6,300","106,000",78,Technology,2024-05-20,DeltaDrive
+C041,46-55,Brand Awareness,28 Days,Facebook,6.00%,$200.00,1.6,Tampa,English,"1,600","46,000",41,Retirement,2024-05-23,EpsilonEdge
+C042,36-45,Lead Generation,21 Days,Instagram,14.00%,$440.00,3.4,New Orleans,English,"4,100","82,000",68,Education,2024-05-27,AlphaMedia
+C043,18-25,Sales,16 Days,Twitter,27.00%,$810.00,6.6,Arlington,English,"9,800","150,000",93,Beauty & Fashion,2024-05-30,ZetaZone
+C044,26-35,Brand Awareness,25 Days,Pinterest,13.00%,$410.00,3.0,Wichita,English,"3,200","67,000",62,Technology,2024-06-03,BetaBrands
+C045,36-45,App Installs,12 Days,Facebook,21.00%,$640.00,5.2,Bakersfield,English,"7,600","124,000",86,Health & Wellness,2024-06-06,GammaGrowth
+C046,18-25,Lead Generation,20 Days,Instagram,16.00%,$500.00,4.1,Aurora,English,"5,500","100,000",76,Education,2024-06-10,DeltaDrive
+C047,46-55,Sales,30 Days,Twitter,4.00%,$170.00,1.1,Anaheim,English,"1,000","35,000",30,Retirement,2024-06-13,EpsilonEdge
+C048,26-35,Brand Awareness,18 Days,Pinterest,17.00%,$530.00,4.4,Santa Ana,English,"6,100","110,000",80,Finance,2024-06-17,AlphaMedia
+C049,36-45,Sales,22 Days,Facebook,12.00%,$390.00,2.8,Corpus Christi,English,"2,800","62,000",59,Home & Garden,2024-06-20,ZetaZone
+C050,18-25,App Installs,8 Days,Instagram,30.00%,$900.00,7.2,Riverside,English,"10,800","162,000",96,Technology,2024-06-24,BetaBrands
+C051,26-35,Lead Generation,26 Days,Twitter,11.00%,$350.00,2.5,Lexington,English,"2,400","53,000",53,Health & Wellness,2024-06-27,GammaGrowth
+C052,46-55,Brand Awareness,30 Days,Pinterest,5.00%,$185.00,1.2,Stockton,English,"1,050","37,000",31,Retirement,2024-07-01,DeltaDrive
+C053,36-45,Sales,15 Days,Facebook,16.00%,$490.00,3.9,Pittsburgh,English,"5,100","96,000",75,Education,2024-07-04,EpsilonEdge
+C054,18-25,App Installs,11 Days,Instagram,25.00%,$750.00,6.1,Anchorage,English,"8,900","136,000",90,Technology,2024-07-08,AlphaMedia
+C055,26-35,Brand Awareness,24 Days,Twitter,10.00%,$320.00,2.3,Greensboro,English,"2,000","48,000",48,Finance,2024-07-11,ZetaZone
+C056,36-45,Lead Generation,19 Days,Pinterest,18.00%,$560.00,4.5,Plano,English,"6,400","112,000",81,Health & Wellness,2024-07-15,BetaBrands
+C057,18-25,Sales,17 Days,Facebook,28.00%,$850.00,6.9,Lincoln,English,"10,100","154,000",94,Beauty & Fashion,2024-07-18,GammaGrowth
+C058,46-55,App Installs,14 Days,Instagram,7.00%,$230.00,1.6,Orlando,English,"1,700","47,000",42,Retirement,2024-07-22,DeltaDrive
+C059,26-35,Brand Awareness,22 Days,Twitter,13.00%,$420.00,3.2,Chandler,English,"3,400","71,000",64,Technology,2024-07-25,EpsilonEdge
+C060,36-45,Sales,20 Days,Pinterest,15.00%,$465.00,3.7,Laredo,English,"4,700","89,000",71,Home & Garden,2024-07-29,AlphaMedia
