@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Ad Campaign Performance Analyzer — Project Documentation</title>
+  <style>
+    body { font-family: Arial, Helvetica, sans-serif; color: #203047; line-height: 1.5; max-width: 900px; margin: 40px auto; padding: 0 36px; }
+    h1 { color: #142b4a; font-size: 30px; margin-bottom: 6px; }
+    h2 { color: #234f83; border-bottom: 1px solid #d7e0eb; padding-bottom: 5px; margin-top: 28px; }
+    h3 { color: #315d8d; margin-top: 20px; }
+    .subtitle { color: #617188; margin-top: 0; }
+    .callout { background: #f1f6fb; border-left: 4px solid #4267b2; padding: 12px 16px; margin: 18px 0; }
+    table { border-collapse: collapse; width: 100%; margin: 12px 0 20px; }
+    th, td { border: 1px solid #d9e1ea; padding: 8px 10px; text-align: left; vertical-align: top; }
+    th { background: #edf3f9; color: #203047; }
+    code { font-family: Menlo, Consolas, monospace; background: #f2f4f7; padding: 1px 4px; }
+    pre { background: #f2f4f7; padding: 14px; border-radius: 5px; white-space: pre-wrap; }
+    .small { color: #64748b; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <h1>Ad Campaign Performance Analyzer</h1>
+  <p class="subtitle">Project Documentation · December 12, 2026</p>
+
+  <div class="callout"><strong>Purpose:</strong> Give marketers one place to compare campaign and channel performance, filter results consistently, and inspect trends over time.</div>
+
+  <h2>1. Project Overview</h2>
+  <p>The Ad Campaign Performance Analyzer is a Python and Streamlit dashboard that reads campaign data from CSV files. It uses pandas for data cleaning and analysis, and Plotly for interactive charts. The default dataset is the 16-column social media advertising sample supplied for the project. The dashboard compares Facebook, Instagram, Pinterest, and Twitter campaigns.</p>
+  <p><strong>Primary audience:</strong> marketers and campaign managers who need to understand campaign spend, traffic, conversions, and ROI without manually building spreadsheet reports.</p>
+
+  <h2>2. Dashboard Features</h2>
+  <table>
+    <thead><tr><th>View</th><th>Contents</th></tr></thead>
+    <tbody>
+      <tr><td>Overview</td><td>Total spend, conversions, CTR, CPC, and average ROI KPI cards; spend and conversions over time; Top 5 campaigns by ROI.</td></tr>
+      <tr><td>Platform Performance</td><td>Channel charts for spend, conversions, and average ROI, plus a table of channel metrics.</td></tr>
+      <tr><td>Campaign Deep-Dive</td><td>Searchable, sortable campaign table and an impressions → clicks → conversions funnel.</td></tr>
+      <tr><td>Trends Over Time</td><td>Selectable spend, clicks, conversions, or ROI trend. Data groups by day for ranges up to 90 days and by week for longer ranges.</td></tr>
+    </tbody>
+  </table>
+  <p>Global sidebar filters cover date range, channel, campaign goal, and customer segment. They apply to every tab. Reset Filters restores the full range and available values for the selected dataset.</p>
+
+  <h2>3. Data Sources and Cleaning</h2>
+  <h3>Default assignment dataset</h3>
+  <p><code>social_media_advertising_sample.csv</code> contains 60 campaign rows dated January 5 through July 29, 2024, across the four supported channels. The source has these columns:</p>
+  <p>Campaign_ID, Target_Audience, Campaign_Goal, Duration, Channel_Used, Conversion_Rate, Acquisition_Cost, ROI, Location, Language, Clicks, Impressions, Engagement_Score, Customer_Segment, Date, Company.</p>
+  <ul>
+    <li><code>Acquisition_Cost</code>: removes dollar signs and commas; parsed as numeric <code>Spend</code>.</li>
+    <li><code>Duration</code>: extracts the number of days into <code>Duration_Days</code>.</li>
+    <li><code>Date</code>: parsed as a date for filtering and trend aggregation.</li>
+    <li><code>Conversion_Rate</code>: percent-formatted values such as <code>12.00%</code> are converted to decimal <code>0.12</code>.</li>
+    <li><code>Conversions</code>: derived by rounding <code>Clicks × Conversion_Rate</code> to a whole number.</li>
+  </ul>
+  <h3>Optional earlier dataset</h3>
+  <p><code>Adcampainge_dashboard.csv</code> is available as an alternate input. It already contains spend and conversions. Its decimal ROI ratios are converted to percentage points for display. Its audience and goal labels are synthetic examples inferred from campaign names; they are not verified targeting facts. The source does not include customer segment, so that field is labeled “Not provided.”</p>
+
+  <h2>4. Metric Definitions</h2>
+  <table>
+    <thead><tr><th>Metric</th><th>Calculation</th><th>Display</th></tr></thead>
+    <tbody>
+      <tr><td>Total Spend</td><td>Sum of Spend over filtered rows</td><td>USD currency with two decimals</td></tr>
+      <tr><td>Total Conversions</td><td>Sum of derived or source conversions</td><td>Whole number</td></tr>
+      <tr><td>CTR</td><td>Total Clicks ÷ Total Impressions × 100</td><td>Percent</td></tr>
+      <tr><td>CPC</td><td>Total Spend ÷ Total Clicks</td><td>USD currency</td></tr>
+      <tr><td>Average CVR</td><td>Arithmetic mean of row Conversion_Rate × 100</td><td>Percent; included in platform summary</td></tr>
+      <tr><td>CPA</td><td>Total Spend ÷ Total Conversions</td><td>USD currency; included in platform summary</td></tr>
+      <tr><td>Average ROI</td><td>Arithmetic mean of ROI over filtered rows</td><td>Percent suffix, following the project brief</td></tr>
+    </tbody>
+  </table>
+  <p>Zero denominators produce an unavailable value rather than an error. Trends sum spend, clicks, and conversions by period, and average ROI by period.</p>
+
+  <h2>5. Technical Design</h2>
+  <ul>
+    <li><strong>UI and app runtime:</strong> Streamlit.</li>
+    <li><strong>CSV and calculations:</strong> pandas.</li>
+    <li><strong>Charts:</strong> Plotly.</li>
+    <li><strong>Loading:</strong> parsed CSV data is cached by file content.</li>
+    <li><strong>Filter flow:</strong> filters are applied once to a shared dataframe, passed to all four tabs.</li>
+    <li><strong>Persistence:</strong> no database; uploads are analyzed in the running Streamlit session.</li>
+    <li><strong>Invalid data:</strong> invalid rows are skipped with a count; an explanatory error appears if no usable rows remain.</li>
+  </ul>
+
+  <h2>6. Run Locally</h2>
+  <p>Use Python 3.10–3.14. From the project folder, create an environment, install dependencies, and start Streamlit:</p>
+  <pre>python3.13 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+streamlit run app.py</pre>
+  <p>The app opens with the assignment dataset. Use the sidebar to select the earlier dataset or upload a supported CSV.</p>
+
+  <h2>7. Project Files</h2>
+  <table>
+    <thead><tr><th>File</th><th>Purpose</th></tr></thead>
+    <tbody>
+      <tr><td><code>app.py</code></td><td>Streamlit interface, data cleaning, metric helpers, filters, and tab renderers.</td></tr>
+      <tr><td><code>social_media_advertising_sample.csv</code></td><td>Default assignment dataset.</td></tr>
+      <tr><td><code>Adcampainge_dashboard.csv</code></td><td>Optional earlier dataset.</td></tr>
+      <tr><td><code>requirements.txt</code>, <code>pyproject.toml</code></td><td>Python dependencies and runtime version range.</td></tr>
+      <tr><td><code>docs/</code></td><td>Product and technical design references.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>8. Repository</h2>
+  <p><a href="https://github.com/sabhyagupta/ad-campaign-performance-analyzer">github.com/sabhyagupta/ad-campaign-performance-analyzer</a></p>
+
+  <h2>9. Known Limitations</h2>
+  <ul>
+    <li>CSV headers must match one of the supported dataset layouts; there is no column-mapping screen.</li>
+    <li>ROI treatment follows the supplied project brief. The assignment dataset ROI value is displayed with a percent suffix; the alternate dataset’s decimal ratio is multiplied by 100 for display.</li>
+    <li>The alternate dataset’s audience and goal values are illustrative only.</li>
+    <li>The app does not persist uploads, export reports, or support currency conversion.</li>
+  </ul>
+  <p class="small">Documentation prepared for the Ad Campaign Performance Analyzer project.</p>
+</body>
+</html>

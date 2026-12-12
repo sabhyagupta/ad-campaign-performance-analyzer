@@ -30,5 +30,7 @@ The assignment ROI values are averaged and displayed with a percent suffix, as s
 
 ## Design documents
 
+- [Full project documentation](Project_Documentation.docx) (editable Word document for Drive upload).
+- [Captioned dashboard video demo](Campaign_Performance_Demo.webm) (silent, approximately 38 seconds).
 - [Product design](docs/product_design.md)
 - [Technical design](docs/technical_design.md)
